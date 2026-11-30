@@ -1,60 +1,63 @@
-# Web Infrastructure and Server Management
+Day 4 - Task 3 (SSH Configuration)
+Date: 03/07/2026
 
-This repository contains my learning and hands-on practice on web infrastructure, web security, FTP, and web server configuration.
+## Completed the following activities:
 
-## Web Infrastructure
+Installed and configured the OpenSSH server.
 
-Learned about:
+Started and enabled the SSH service.
 
-- Domain names and their purpose
-- DNS (Domain Name System)
-- Name Servers
-- Web Servers
-- How a website is accessed from a browser
+Checked SSH service status.
 
-## Web Security
+Connected remotely from another Linux system.
 
-Learned the basics of HTTPS and SSL certificates.
+Verified successful login using SSH.
 
-- Difference between HTTP and HTTPS
-- Role of SSL certificates in secure communication
-- Importance of encrypted data transfer
+Recorded server IP address and login username.
 
-## Advanced Search Techniques
 
-Practiced using search operators such as:
+## Commands practiced:
 
-- `site:`
-- `filetype:`
-- `intitle:`
+sudo apt install openssh-server
 
-Also learned how sitemaps help search engines index websites.
+sudo systemctl start ssh
 
-## FTP Configuration
+sudo systemctl enable ssh
 
-Performed remote file management by:
+systemctl status ssh
 
-- Creating an InfinityFree FTP account
-- Connecting to the FTP server using WinSCP
-- Uploading and managing website files
+ssh username@ip_address
 
-## Web Server Configuration
+hostname -I
 
-Installed and configured:
+whoami
 
-- Apache Web Server
-- Nginx Web Server
+## Task 4 (FTP Configuration) 
 
-Learned how to start, stop, and verify web server services using Linux commands.
+# Completed the following activities:
 
-## Skills Learned
+Installed and configured an FTP server.
 
-- Web Infrastructure
-- DNS Basics
-- SSL & HTTPS
-- FTP Configuration
-- WinSCP
-- Apache
-- Nginx
-- Linux Server Management
-- Website Deployment Basics
+Created a user account for FTP access.
+
+Connected to the FTP server successfully.
+
+Uploaded a file from the client system.
+
+Downloaded a file from the server.
+
+Verified that file transfer was completed successfully.
+
+## Commands practiced:
+
+sudo apt install vsftpd
+
+sudo systemctl start vsftpd
+
+ftp server_ip
+
+put filename
+
+get filename
+
+Successfully configured FTP and transferred files between two Linux systems
